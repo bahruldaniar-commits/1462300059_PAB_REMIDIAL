@@ -1,0 +1,36 @@
+{
+  "_INSTRUKSI_": "GANTI FILE INI dengan google-services.json ASLI dari Firebase Console",
+  "_LANGKAH_": [
+    "1. Buka https://console.firebase.google.com",
+    "2. Buat project baru atau pilih yang sudah ada",
+    "3. Tambahkan aplikasi Android dengan package name: com.example.spacenews",
+    "4. Download google-services.json",
+    "5. Letakkan file ini di folder: android/app/google-services.json",
+    "6. Aktifkan: Authentication (Email/Password), Firestore Database",
+    "7. Jalankan: dart pub global activate flutterfire_cli",
+    "8. Jalankan: flutterfire configure",
+    "9. Update main.dart: uncomment DefaultFirebaseOptions"
+  ],
+  "project_info": {
+    "project_number": "DARI_FIREBASE_CONSOLE",
+    "project_id": "DARI_FIREBASE_CONSOLE",
+    "storage_bucket": "DARI_FIREBASE_CONSOLE"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "DARI_FIREBASE_CONSOLE",
+        "android_client_info": {
+          "package_name": "com.example.spacenews"
+        }
+      },
+      "api_key": [{"current_key": "DARI_FIREBASE_CONSOLE"}],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
